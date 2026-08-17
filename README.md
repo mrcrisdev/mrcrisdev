@@ -5,6 +5,7 @@
 - 👀 I'm interested in coding
 - 🤖 I train CEOs and leadership teams to apply AI across their operations — cutting cost, not headcount-shaped busywork
 - 🧩 Full-stack: web platforms, e-commerce, data pipelines, automation, AI tooling
+- 🟦 Full-stack WordPress: core, themes, plugins, WooCommerce, REST/headless, scaling
 - 📈 Digital marketing: SEO, performance ads, marketing automation, analytics
 - 🏢 Running an agency: delivery, team, process, P&L
 - ⚡ Performance, security, clean UX. Zero fluff.
@@ -49,8 +50,11 @@ Content and reporting cycles cut from days to hours · support and sales follow-
 **Mobile & Cross-platform**
 `React Native` `Expo` `Flutter` `Electron` `Capacitor`
 
-**E-commerce & CMS**
-`Shopify / Liquid` `WooCommerce` `WordPress (Sage, Bedrock, Headless)` `Magento` `Strapi` `Sanity` `Payload` `Medusa`
+**WordPress (Full-stack)**
+`Core & Hooks API` `Custom Themes (Sage, Blade, Bedrock)` `Plugin Development` `Gutenberg Blocks` `ACF Pro` `WooCommerce (custom gateways, shipping, checkout)` `REST API & WP-CLI` `Multisite` `Headless WP (REST / GraphQL)` `Custom DB Tables & Queries` `Migration & Scaling` `Hardening & Performance Tuning`
+
+**Other E-commerce & CMS**
+`Shopify / Liquid` `Magento` `Strapi` `Sanity` `Payload` `Medusa`
 
 **Data & Storage**
 `PostgreSQL` `MySQL / MariaDB` `MongoDB` `SQLite` `Redis` `Elasticsearch / Meilisearch` `ClickHouse` `Prisma` `Drizzle` `BigQuery`
