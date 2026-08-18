@@ -4,10 +4,14 @@
 
 - 👀 I'm interested in coding
 - 🤖 I train CEOs and leadership teams to apply AI across their operations — cutting cost, not headcount-shaped busywork
-- 🧩 Full-stack: web platforms, e-commerce, data pipelines, automation, AI tooling
-- 🟦 Full-stack WordPress: core, themes, plugins, WooCommerce, REST/headless, scaling
-- 📈 Digital marketing: SEO, GEO (AI search optimization), performance ads, automation, analytics
-- 🏢 Running an agency: delivery, team, process, P&L
+- 🌐 **Full-stack Web** — SPA, SSR/SSG, headless commerce, REST/GraphQL APIs, real-time services, microservices
+- 📱 **Full-stack Mobile** — cross-platform iOS/Android apps, offline-first sync, push, in-app payments, store release
+- 🖥️ **Full-stack Desktop (Windows)** — Electron/Tauri apps, native installers, auto-update, local DB, hardware/peripheral & printer integration
+- 🟦 **Full-stack WordPress** — core, custom themes, plugins, WooCommerce, REST/headless, migration & scaling
+- 🧩 **Backend & Data** — schema design, integrations (payments, ERP, CRM, logistics), crawlers, ETL pipelines, job queues
+- ☁️ **DevOps** — Docker, CI/CD, Nginx, Cloudflare, monitoring, backup & recovery
+- 📈 **Digital marketing** — SEO, GEO (AI search optimization), performance ads, automation, analytics
+- 🏢 **Business** — running an agency: delivery, team, process, P&L
 - ⚡ Performance, security, clean UX. Zero fluff.
 
 ---
