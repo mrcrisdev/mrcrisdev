@@ -6,7 +6,7 @@
 - 🤖 I train CEOs and leadership teams to apply AI across their operations — cutting cost, not headcount-shaped busywork
 - 🧩 Full-stack: web platforms, e-commerce, data pipelines, automation, AI tooling
 - 🟦 Full-stack WordPress: core, themes, plugins, WooCommerce, REST/headless, scaling
-- 📈 Digital marketing: SEO, performance ads, marketing automation, analytics
+- 📈 Digital marketing: SEO, GEO (AI search optimization), performance ads, automation, analytics
 - 🏢 Running an agency: delivery, team, process, P&L
 - ⚡ Performance, security, clean UX. Zero fluff.
 
@@ -66,13 +66,19 @@ Content and reporting cycles cut from days to hours · support and sales follow-
 `Linux` `Docker` `Kubernetes` `Nginx` `Cloudflare (Workers / R2 / APO)` `AWS (EC2, S3, Lambda, RDS)` `GCP` `Vercel` `GitHub Actions` `Terraform` `CI/CD` `Grafana / Sentry`
 
 **AI & Automation**
-`Anthropic / Claude API` `MCP` `OpenAI API` `LangChain` `RAG` `Vector DBs (pgvector, Qdrant)` `n8n` `Make` `Telegram / Lark / Slack Bots` `Google Workspace APIs`
+`Anthropic / Claude API` `MCP` `OpenAI API` `Gemini API` `LangChain` `RAG` `Vector DBs (pgvector, Qdrant)` `Embeddings & Semantic Search` `Agentic Workflows / Tool Use` `Prompt & Context Engineering` `n8n` `Make` `Telegram / Lark / Slack Bots` `Google Workspace APIs`
 
 **Analytics & Growth**
 `GA4` `GTM` `Server-side Tracking` `Search Console` `Schema.org / JSON-LD` `Core Web Vitals` `A/B Testing` `Meta / Google Ads APIs` `Looker Studio`
 
+**SEO & GEO Tooling**
+`Ahrefs` `Semrush` `Screaming Frog` `Sitebulb` `Google Search Console API` `Bing Webmaster` `Merkle / Schema Validators` `Profound` `Otterly.ai` `Peec AI` `AI Answer & Citation Trackers` `Server Log Analysis` `llms.txt / robots.txt Bot Policy`
+
 **Digital Marketing**
 `Technical SEO` `Content & Silo Architecture` `E-E-A-T` `Local SEO` `Google Ads` `Meta Ads` `Remarketing` `Email & CRM Automation` `Landing Page CRO` `Marketing Attribution`
+
+**GEO — Generative Engine Optimization**
+`AI Overviews / AI Mode` `ChatGPT · Perplexity · Claude · Gemini Visibility` `Answer-first Content Structuring` `Entity & Knowledge Graph Optimization` `Structured Data for LLMs` `llms.txt` `Citation & Brand Mention Tracking` `Retrieval-friendly Information Architecture` `AI Crawler Access Control (robots / bot policy)` `Prompt-share of Voice Monitoring`
 
 **Tooling**
 `Git` `Monorepo (Turborepo, pnpm)` `Composer` `Webpack` `ESLint / Prettier` `PHPStan` `Vitest / Jest / Playwright Test` `Postman` `Figma`
@@ -98,6 +104,9 @@ Source discovery → extraction (API, crawler, feed) → normalization and dedup
 
 ### 5. Growth & SEO
 Keyword clustering and topical mapping → internal link architecture → content briefs with E-E-A-T requirements → AI-assisted drafting with editorial review → technical on-page pass (meta, headings, structured data, canonicals, hreflang) → indexing and rank monitoring → 30/60/90-day refresh cycle.
+
+### 5b. GEO — Optimizing for AI Search
+Audit how the brand currently surfaces in AI answers → map the prompts customers actually ask, not just keywords → restructure content answer-first with clear claims, entities, and sourced data → strengthen the entity layer (schema, consistent NAP, authoritative citations, knowledge panel) → make pages retrieval-friendly (clean semantics, chunkable sections, stable URLs, `llms.txt`) → decide crawler policy per AI bot → track citations, brand mentions, and share of answers across ChatGPT, Perplexity, Gemini, Claude, and AI Overviews → iterate on the prompts where competitors get cited and you don't.
 
 ### 6. Performance & Security
 Baseline audit (Lighthouse, WebPageTest, profiler, query analysis) → query and N+1 elimination → bundle splitting, critical CSS, modern image formats, lazy loading → multi-layer caching (app, object, CDN, edge) → hardening: WAF, rate limits, least-privilege, secrets management, dependency scanning, 2FA → automated offsite backups and restore drills.
