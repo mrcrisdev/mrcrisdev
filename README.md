@@ -16,6 +16,23 @@
 
 ---
 
+## 🛒 POD E-commerce Support
+
+I provide technical support for **3 print-on-demand e-commerce teams** — **15 storefronts across 3 systems** on **WooCommerce** and **Shopify**, generating **>$10M/year in revenue**.
+
+**What that involves**
+- Multi-store architecture: shared codebase and theme layer, per-store config, staging → production flow
+- Product operations at scale: bulk catalog import/sync, variants and mockups, SKU hygiene, pricing and currency rules
+- Storefront engineering: custom themes, product personalization and live preview, checkout and upsell flows
+- Order pipeline: order routing to fulfillment/supplier APIs, tracking sync, refund and dispute handling
+- Integrations: payment gateways, shipping and tax, POD suppliers, CRM and email, ad-platform feeds and pixels
+- Reliability: caching and CDN strategy, peak-season load prep, uptime and error monitoring, backup and rollback
+- Compliance and risk: gateway rules, IP/DMCA takedown workflow, fraud and chargeback controls
+- Reporting: unified sales, margin, and ad-spend data across all stores in one dashboard
+- Enablement: SOPs, automations, and training so each team ships without waiting on a developer
+
+---
+
 ## 🤖 AI for Business
 
 I help business owners move past chatbot demos into AI that actually changes the cost structure.
