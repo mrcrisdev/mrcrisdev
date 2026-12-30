@@ -1,6 +1,6 @@
 # 👋 Hi, I'm @mrcrisdev
 
-**CEO @ Azwell Co., Ltd** · **Senior Developer & Digital Marketing @ VIET NET** — Ho Chi Minh City 🇻🇳
+**CEO @ Azwell Co., Ltd** · **Developer & Digital Marketing @ VIET NET** — Ho Chi Minh City 🇻🇳
 
 ## 📬 Contact
 
